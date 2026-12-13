@@ -1,0 +1,348 @@
+1
+00:00:00,040 --> 00:00:02,310
+You are lying in bed.
+
+2
+00:00:02,310 --> 00:00:04,210
+The day is over.
+
+3
+00:00:04,210 --> 00:00:08,370
+Your eyes are heavy, your thoughts are going soft,
+
+4
+00:00:08,370 --> 00:00:11,520
+and you are just about to drift off.
+
+5
+00:00:11,690 --> 00:00:16,610
+Then, out of nowhere, your whole body jumps.
+
+6
+00:00:16,610 --> 00:00:18,230
+Your leg kicks.
+
+7
+00:00:18,230 --> 00:00:20,100
+Your heart is racing.
+
+8
+00:00:20,100 --> 00:00:22,630
+And you are wide awake.
+
+9
+00:00:22,700 --> 00:00:24,420
+Nothing happened.
+
+10
+00:00:24,420 --> 00:00:27,240
+So why did your body just do that?
+
+11
+00:00:27,240 --> 00:00:29,330
+You are not alone.
+
+12
+00:00:29,330 --> 00:00:33,980
+About seven in ten people have felt this at least once.
+
+13
+00:00:33,980 --> 00:00:37,930
+One in ten feel it almost every day.
+
+14
+00:00:37,940 --> 00:00:40,180
+It even has a name.
+
+15
+00:00:40,180 --> 00:00:43,570
+Scientists call it a hypnic jerk,
+
+16
+00:00:43,570 --> 00:00:46,240
+from the Greek word for sleep.
+
+17
+00:00:46,320 --> 00:00:48,610
+To understand it, we first need
+
+18
+00:00:48,610 --> 00:00:51,730
+to look at what happens when you fall asleep.
+
+19
+00:00:51,730 --> 00:00:55,800
+Falling asleep is not like flipping a switch.
+
+20
+00:00:55,840 --> 00:00:58,530
+It is more like a handover.
+
+21
+00:00:58,530 --> 00:01:02,530
+All day, a small part at the base of your brain
+
+22
+00:01:02,530 --> 00:01:05,290
+keeps you awake and alert.
+
+23
+00:01:05,290 --> 00:01:08,430
+At night, it slowly hands control
+
+24
+00:01:08,430 --> 00:01:11,930
+to the parts of your brain that make you sleep.
+
+25
+00:01:11,990 --> 00:01:14,170
+Your breathing slows.
+
+26
+00:01:14,170 --> 00:01:15,970
+Your heart slows.
+
+27
+00:01:15,970 --> 00:01:19,050
+And your muscles start to let go.
+
+28
+00:01:19,050 --> 00:01:22,740
+Most nights, that handover is smooth.
+
+29
+00:01:22,740 --> 00:01:25,570
+But sometimes it is not.
+
+30
+00:01:25,580 --> 00:01:29,330
+Sometimes the awake side is still on duty
+
+31
+00:01:29,330 --> 00:01:32,380
+when your muscles suddenly go limp.
+
+32
+00:01:32,380 --> 00:01:35,930
+And that is where things get weird.
+
+33
+00:01:35,930 --> 00:01:40,000
+One idea is that your brain gets confused.
+
+34
+00:01:40,000 --> 00:01:42,920
+Your muscles relax all at once,
+
+35
+00:01:42,920 --> 00:01:47,910
+and your brain reads that as something much more dangerous.
+
+36
+00:01:47,910 --> 00:01:50,450
+It thinks you are falling.
+
+37
+00:01:50,540 --> 00:01:54,230
+So it does what it does whenever you fall.
+
+38
+00:01:54,300 --> 00:01:57,680
+It sends a sudden signal to your muscles.
+
+39
+00:01:57,680 --> 00:01:59,170
+Catch yourself.
+
+40
+00:01:59,170 --> 00:02:00,800
+Now.
+
+41
+00:02:00,810 --> 00:02:05,400
+That is why the jolt so often comes with a feeling.
+
+42
+00:02:05,400 --> 00:02:07,260
+You trip on a step.
+
+43
+00:02:07,260 --> 00:02:09,420
+You slip off a curb.
+
+44
+00:02:09,420 --> 00:02:11,750
+You drop into nothing.
+
+45
+00:02:11,990 --> 00:02:15,920
+Sometimes it even comes with a tiny dream.
+
+46
+00:02:15,920 --> 00:02:18,580
+And it starts in the same part of the brain
+
+47
+00:02:18,580 --> 00:02:22,300
+that makes you jump when someone scares you.
+
+48
+00:02:22,500 --> 00:02:26,300
+But why would a brain fear falling in bed?
+
+49
+00:02:26,590 --> 00:02:31,730
+For an answer, some scientists look a very long way back.
+
+50
+00:02:31,730 --> 00:02:37,560
+Millions of years ago, our early ancestors did not sleep in beds.
+
+51
+00:02:37,560 --> 00:02:40,220
+They slept up in the trees.
+
+52
+00:02:40,360 --> 00:02:46,140
+Picture an early primate curled up on a branch high above the ground.
+
+53
+00:02:46,140 --> 00:02:50,320
+If it relaxed too deeply, it could slip and fall.
+
+54
+00:02:50,320 --> 00:02:53,450
+A sudden jolt at the moment of letting go
+
+55
+00:02:53,450 --> 00:02:57,080
+would wake it just long enough to grab on,
+
+56
+00:02:57,080 --> 00:02:59,970
+or to check that it was still safe.
+
+57
+00:03:00,290 --> 00:03:05,760
+A psychologist in Colorado called it an archaic reflex.
+
+58
+00:03:05,840 --> 00:03:11,730
+A leftover from a time when falling asleep really could mean falling.
+
+59
+00:03:11,810 --> 00:03:14,010
+It is only an idea.
+
+60
+00:03:14,010 --> 00:03:16,610
+Nobody can go back and test it.
+
+61
+00:03:16,610 --> 00:03:21,230
+But it might explain why the jolt so often feels like falling,
+
+62
+00:03:21,230 --> 00:03:23,950
+and not like anything else.
+
+63
+00:03:24,070 --> 00:03:27,380
+Here is the part you can actually notice.
+
+64
+00:03:27,550 --> 00:03:31,800
+Hypnic jerks come more often on certain nights.
+
+65
+00:03:31,800 --> 00:03:34,340
+When you are very tired.
+
+66
+00:03:34,350 --> 00:03:36,040
+When you are stressed.
+
+67
+00:03:36,040 --> 00:03:38,580
+When you had coffee late in the day,
+
+68
+00:03:38,580 --> 00:03:41,830
+or a hard workout just before bed.
+
+69
+00:03:41,930 --> 00:03:45,520
+All of these keep your brain a little too awake
+
+70
+00:03:45,520 --> 00:03:48,660
+while your body is trying to switch off.
+
+71
+00:03:48,660 --> 00:03:51,080
+So the handover gets messy.
+
+72
+00:03:51,080 --> 00:03:53,640
+And there is a strange loop.
+
+73
+00:03:53,640 --> 00:03:57,390
+Some people start to worry about the jolt itself.
+
+74
+00:03:57,390 --> 00:04:00,620
+They lie in bed, waiting for it.
+
+75
+00:04:00,620 --> 00:04:03,930
+And that worry keeps the brain on alert,
+
+76
+00:04:03,930 --> 00:04:07,370
+which can make the next one more likely.
+
+77
+00:04:07,370 --> 00:04:13,340
+The good news is that for almost everyone, it is completely harmless.
+
+78
+00:04:13,340 --> 00:04:16,610
+It does not mean anything is wrong.
+
+79
+00:04:16,630 --> 00:04:21,400
+Most of the time, it just means you were about to fall asleep.
+
+80
+00:04:21,400 --> 00:04:26,070
+So the next time your body jumps just as you drift off,
+
+81
+00:04:26,070 --> 00:04:28,150
+do not panic.
+
+82
+00:04:28,150 --> 00:04:30,780
+Your brain is not broken.
+
+83
+00:04:30,780 --> 00:04:33,310
+It is an old safety system,
+
+84
+00:04:33,310 --> 00:04:35,790
+a little too quick on the trigger,
+
+85
+00:04:35,790 --> 00:04:39,040
+still trying to catch you before you fall.
+
+86
+00:04:39,040 --> 00:04:41,750
+Even though you are safe in bed.
+
+87
+00:04:41,750 --> 00:04:45,730
+And somehow, that oddly makes sense.
+
