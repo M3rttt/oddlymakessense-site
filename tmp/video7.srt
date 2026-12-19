@@ -1,0 +1,372 @@
+1
+00:00:00,000 --> 00:00:04,110
+You walk into a café you have never been to before.
+
+2
+00:00:04,240 --> 00:00:08,970
+And suddenly, a strange feeling washes over you.
+
+3
+00:00:09,040 --> 00:00:10,950
+You have been here.
+
+4
+00:00:10,950 --> 00:00:13,940
+You have seen this exact moment.
+
+5
+00:00:13,940 --> 00:00:16,900
+But you know that is impossible.
+
+6
+00:00:17,210 --> 00:00:21,240
+A few seconds later, the feeling is gone.
+
+7
+00:00:21,430 --> 00:00:24,160
+So what just happened inside your head?
+
+8
+00:00:24,160 --> 00:00:26,500
+That feeling has a name.
+
+9
+00:00:26,500 --> 00:00:28,310
+Déjà vu.
+
+10
+00:00:28,310 --> 00:00:31,370
+It is French for "already seen."
+
+11
+00:00:31,390 --> 00:00:33,670
+And you are not alone.
+
+12
+00:00:33,670 --> 00:00:36,960
+In surveys, about two out of three people
+
+13
+00:00:36,960 --> 00:00:40,160
+say they have felt it at least once.
+
+14
+00:00:40,160 --> 00:00:42,620
+It shows up most in young people,
+
+15
+00:00:42,620 --> 00:00:45,340
+and it fades as we get older.
+
+16
+00:00:45,340 --> 00:00:48,050
+People who travel a lot feel it more.
+
+17
+00:00:48,050 --> 00:00:51,560
+So do people who are tired or stressed.
+
+18
+00:00:51,790 --> 00:00:57,110
+For a long time, déjà vu had a spooky reputation.
+
+19
+00:00:57,110 --> 00:01:01,140
+Some people thought it was a memory from a past life.
+
+20
+00:01:01,180 --> 00:01:04,530
+Others thought it was a glimpse of the future.
+
+21
+00:01:04,620 --> 00:01:07,810
+Scientists had a simpler suspect.
+
+22
+00:01:07,810 --> 00:01:09,700
+Your memory.
+
+23
+00:01:09,780 --> 00:01:11,580
+Here is the idea.
+
+24
+00:01:11,580 --> 00:01:14,890
+Your memory does two different jobs.
+
+25
+00:01:14,940 --> 00:01:17,600
+One job is recalling.
+
+26
+00:01:17,700 --> 00:01:22,870
+That is when you can say exactly where and when you saw something.
+
+27
+00:01:23,090 --> 00:01:26,070
+The other job is just a feeling.
+
+28
+00:01:26,070 --> 00:01:28,650
+Familiar, or new.
+
+29
+00:01:28,810 --> 00:01:32,020
+Most of the time, the two jobs agree.
+
+30
+00:01:32,020 --> 00:01:36,710
+But sometimes the feeling of familiar switches on,
+
+31
+00:01:36,710 --> 00:01:40,640
+and recall finds nothing to explain it.
+
+32
+00:01:40,960 --> 00:01:46,220
+A psychologist named Anne Cleary decided to test this.
+
+33
+00:01:46,220 --> 00:01:51,750
+Her team had people look around virtual rooms built in a video game.
+
+34
+00:01:51,780 --> 00:01:55,060
+Later, they saw new rooms.
+
+35
+00:01:55,080 --> 00:01:58,770
+Some of those new rooms had a hidden twist.
+
+36
+00:01:58,770 --> 00:02:02,350
+A different place, different objects,
+
+37
+00:02:02,350 --> 00:02:06,580
+but the same layout as a room they had seen before.
+
+38
+00:02:06,720 --> 00:02:10,980
+Often, people could not recall the old room.
+
+39
+00:02:11,170 --> 00:02:15,400
+And when that happened, in the rooms with the same layout,
+
+40
+00:02:15,400 --> 00:02:19,860
+they were more likely to say they felt déjà vu.
+
+41
+00:02:20,060 --> 00:02:24,120
+So maybe that café is not really new to you.
+
+42
+00:02:24,120 --> 00:02:27,960
+Maybe its tables and doors sit in the same pattern
+
+43
+00:02:27,960 --> 00:02:31,940
+as a place you saw years ago and forgot.
+
+44
+00:02:31,960 --> 00:02:34,340
+Your brain notices the match,
+
+45
+00:02:34,340 --> 00:02:36,740
+even when you cannot.
+
+46
+00:02:36,860 --> 00:02:39,950
+Then, in twenty eighteen, Cleary
+
+47
+00:02:39,950 --> 00:02:43,790
+looked at another strange part of déjà vu.
+
+48
+00:02:43,790 --> 00:02:46,840
+That feeling of knowing what comes next.
+
+49
+00:02:46,840 --> 00:02:51,840
+People moved through scenes and had to guess the next turn.
+
+50
+00:02:51,920 --> 00:02:55,790
+During déjà vu, many of them had a strong feeling
+
+51
+00:02:55,790 --> 00:02:58,010
+that they knew the answer.
+
+52
+00:02:58,010 --> 00:03:01,730
+But they did no better than a random guess.
+
+53
+00:03:01,750 --> 00:03:06,230
+The feeling of seeing the future was just a feeling.
+
+54
+00:03:06,230 --> 00:03:08,750
+But that still leaves a puzzle.
+
+55
+00:03:08,750 --> 00:03:12,620
+Why does déjà vu feel so wrong?
+
+56
+00:03:12,650 --> 00:03:15,700
+Why not just feel familiar?
+
+57
+00:03:15,830 --> 00:03:19,560
+In twenty sixteen, researchers in Scotland
+
+58
+00:03:19,560 --> 00:03:23,380
+tried to create déjà vu on purpose.
+
+59
+00:03:23,380 --> 00:03:27,600
+They showed people lists of words, like these.
+
+60
+00:03:27,600 --> 00:03:28,850
+Bed.
+
+61
+00:03:28,850 --> 00:03:30,190
+Pillow.
+
+62
+00:03:30,190 --> 00:03:31,520
+Night.
+
+63
+00:03:31,520 --> 00:03:32,960
+Dream.
+
+64
+00:03:32,960 --> 00:03:36,060
+Every word was linked to sleep,
+
+65
+00:03:36,060 --> 00:03:39,220
+but the word sleep was never shown.
+
+66
+00:03:39,220 --> 00:03:41,450
+Then they asked a question.
+
+67
+00:03:41,450 --> 00:03:45,210
+Did you see any word that starts with S?
+
+68
+00:03:45,210 --> 00:03:46,600
+No.
+
+69
+00:03:46,920 --> 00:03:49,910
+Later, the word sleep came up.
+
+70
+00:03:49,910 --> 00:03:51,650
+It felt familiar.
+
+71
+00:03:51,650 --> 00:03:55,740
+But the volunteers knew it had not been shown.
+
+72
+00:03:55,990 --> 00:04:00,500
+They scanned the brains of twenty one volunteers during this test.
+
+73
+00:04:00,500 --> 00:04:04,730
+You might expect the brain's main memory hub to light up.
+
+74
+00:04:04,730 --> 00:04:06,280
+It did not.
+
+75
+00:04:06,280 --> 00:04:11,550
+Instead, some of the busiest areas were near the front of the brain.
+
+76
+00:04:11,550 --> 00:04:15,990
+The parts that check for mistakes and settle conflicts.
+
+77
+00:04:16,030 --> 00:04:19,020
+So one idea is that déjà vu
+
+78
+00:04:19,020 --> 00:04:21,630
+is not a broken memory at all.
+
+79
+00:04:21,630 --> 00:04:24,790
+It may be your brain catching a mistake.
+
+80
+00:04:24,820 --> 00:04:27,000
+Something feels familiar,
+
+81
+00:04:27,000 --> 00:04:28,960
+your brain checks the files,
+
+82
+00:04:28,960 --> 00:04:31,360
+and finds no match.
+
+83
+00:04:31,500 --> 00:04:35,660
+That clash is the strange feeling you notice.
+
+84
+00:04:35,680 --> 00:04:37,250
+If that is right,
+
+85
+00:04:37,250 --> 00:04:41,910
+déjà vu could be a sign that your memory checker is working well.
+
+86
+00:04:41,910 --> 00:04:46,570
+Rarely, déjà vu can be part of a medical condition.
+
+87
+00:04:46,570 --> 00:04:51,190
+If it comes very often, or with other unusual feelings,
+
+88
+00:04:51,190 --> 00:04:53,930
+it is worth asking a doctor.
+
+89
+00:04:53,930 --> 00:04:58,350
+But for most of us, it is just a passing flicker.
+
+90
+00:04:58,390 --> 00:05:02,990
+So the next time déjà vu hits, do not panic.
+
+91
+00:05:02,990 --> 00:05:05,220
+You are not seeing the future.
+
+92
+00:05:05,220 --> 00:05:08,850
+You may be watching your brain fact-check itself.
+
+93
+00:05:08,850 --> 00:05:12,630
+And somehow, that oddly makes sense.
+
